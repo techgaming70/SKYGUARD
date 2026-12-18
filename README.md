@@ -24,3 +24,16 @@ Prototype under development.
 - JavaScript
 - Arduino
 - C++
+## Project Screenshots
+
+### SKYGUARD CONTROL
+![Dashboard](documentation/screenshots/skyguard_dashboard.png)
+
+### SKYGUARD NODE
+![Hardware Prototype](documentation/screenshots/skyguard_node_hardware.png)
+
+## Documentation
+
+- [System Architecture](documentation/architecture.md)
+- [Development Roadmap](documentation/ROADMAP.md)
+- [Screenshots](documentation/screenshots/README.md)
