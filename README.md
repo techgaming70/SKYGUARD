@@ -27,7 +27,7 @@ Prototype under development.
 ## Project Screenshots
 
 ### SKYGUARD CONTROL
-![Dashboard](documentation/screenshots/skyguard_dashboard.png)
+![Dashboard](documentation/screenshots/dashboard.png)
 
 ### SKYGUARD NODE
 ![Hardware Prototype](documentation/screenshots/skyguard_node_hardware.png)
